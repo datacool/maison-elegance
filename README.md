@@ -1,36 +1,84 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MAISON ÉLÉGANCE
 
-## Getting Started
+프리미엄 패션 브랜드 웹사이트 - 시대를 초월하는 우아함을 추구하는 Next.js 기반 웹 애플리케이션
 
-First, run the development server:
+## 프로젝트 소개
+
+MAISON ÉLÉGANCE는 세련된 디자인과 최상의 품질로 일상에 특별함을 더하는 프리미엄 패션 브랜드 웹사이트입니다.
+
+## 기술 스택
+
+- **Next.js 16.0.10** - React 프레임워크
+- **TypeScript** - 타입 안정성
+- **Tailwind CSS 4.1.9** - 유틸리티 기반 CSS
+- **Radix UI** - 접근성 기반 UI 컴포넌트
+- **Lucide React** - 아이콘 라이브러리
+- **Vercel Analytics** - 웹 분석
+
+## 시작하기
+
+### 필수 요구사항
+
+- Node.js 18.x 이상
+- npm 또는 yarn
+
+### 설치 및 실행
 
 ```bash
+# 의존성 설치
+npm install
+
+# 개발 서버 실행
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+브라우저에서 [http://localhost:3000](http://localhost:3000)을 열어 확인하세요.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 빌드
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+# 프로덕션 빌드
+npm run build
 
-## Learn More
+# 프로덕션 서버 실행
+npm start
+```
 
-To learn more about Next.js, take a look at the following resources:
+## 프로젝트 구조
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
+my-app/
+├── app/                    # Next.js App Router
+│   ├── careers/           # 채용정보 페이지
+│   ├── layout.tsx         # 루트 레이아웃
+│   └── page.tsx           # 메인 홈페이지
+├── components/            # 재사용 가능한 컴포넌트
+│   ├── about-section.tsx
+│   ├── collection-section.tsx
+│   ├── footer.tsx
+│   ├── header.tsx
+│   ├── hero-section.tsx
+│   ├── testimonial-section.tsx
+│   ├── values-section.tsx
+│   └── ui/               # UI 컴포넌트
+└── public/                # 정적 파일
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 주요 기능
 
-## Deploy on Vercel
+- ✅ 반응형 디자인 (모바일/태블릿/데스크톱)
+- ✅ Hero 섹션 및 브랜드 스토리
+- ✅ 컬렉션 갤러리
+- ✅ 고객 후기 캐러셀
+- ✅ 채용정보 페이지
+- ✅ Unsplash 이미지 통합
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 배포
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+이 프로젝트는 [Vercel](https://vercel.com)에서 쉽게 배포할 수 있습니다.
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/datacool/maison-elegance)
+
+## 라이선스
+
+이 프로젝트는 개인 프로젝트입니다.
